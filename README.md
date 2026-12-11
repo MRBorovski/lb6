@@ -26,7 +26,7 @@ draw_map(
 
 ## Рисунок
 
-screen1.png
+!screen1.png
 
 ## Результати
 
