@@ -26,7 +26,7 @@ draw_map(
 
 ## Рисунок
 
-!screen1.png
+![Експеримент 1](screenshot1.png)
 
 ## Результати
 
@@ -69,7 +69,7 @@ draw*map(
 
 ## Рисунок
 
-screen2.png
+![Експеримент 2](screenshot2.png)
 
 ## Результати
 
@@ -102,7 +102,7 @@ my_a = astar(GRAPH, MY_START, MY_GOAL)
 
 ## Рисунок
 
-screen3.png
+![Експеримент 3](screenshot3.png)
 
 ## Таблиця для експериментів 1–3
 
@@ -153,7 +153,7 @@ for w in [0, 1, 1.5, 3]:
 
 ## Рисунок
 
-screen4.png
+![Експеримент 4](screenshot4.png)
 
 ## Таблиця результатів
 
